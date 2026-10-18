@@ -1,0 +1,16 @@
+# Secrets: never commit real keys. Only the blank template is allowed.
+.env
+.env.*
+!.env.example
+.env.functions
+.env.local
+.env.local.save
+
+# Dependencies and build output
+node_modules
+dist
+*.tsbuildinfo
+
+# Local product photos (uploaded by the bulk script, not stored in git)
+photos/*
+!photos/README.txt

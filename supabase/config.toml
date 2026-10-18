@@ -1,0 +1,14 @@
+# Supabase project config (functions only; the rest uses platform defaults).
+[functions.paypal-webhook]
+# PayPal cannot send a Supabase JWT. Authenticity is proven by PayPal's verify-webhook-signature API.
+verify_jwt = false
+
+[functions.expire-orders]
+# Called by a scheduler. Protected by the x-cron-secret header (CRON_SECRET).
+verify_jwt = false
+
+[functions.checkout]
+verify_jwt = true
+
+[functions.admin-actions]
+verify_jwt = true
